@@ -1,0 +1,30 @@
+# 小红书发布配置
+
+xiaohongshu:
+  # 占位图 URL（当没有提供图片时使用）
+  placeholder_image: "https://dummyimage.com/1080x1920/000/fff.png&text=OpenClaw"
+
+  # 默认标签（如果内容中没有 # 标签，会自动添加）
+  default_tags:
+    - 日常
+    - 记录
+
+  # 风格模式：normal（标准）| simple（简洁）| vivid（活泼）
+  style_mode: "normal"
+
+  # 是否自动添加 emoji
+  add_emoji: true
+
+  # 标题最大长度（中文字数）
+  title_max_length: 20
+
+  # 占位图样式（自定义）
+  placeholder:
+    width: 1080
+    height: 1920
+    background: "#FFFFFF"
+    text_color: "#000000"
+    text: "OpenClaw Auto"
+
+# 日志级别：debug, info, warn, error
+log_level: "info"

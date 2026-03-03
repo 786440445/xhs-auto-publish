@@ -1,0 +1,34 @@
+# 日志
+logs/
+*.log
+
+# 配置文件（包含可能敏感信息）
+config/local.yaml
+config/secrets.yaml
+
+# 数据
+data/
+images/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 小红书 Cookie
+xhs-data/cookies.json
+xhs-data/*.json
