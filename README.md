@@ -1,4 +1,4 @@
-# 小红书自动发布 Skill
+# xhs-auto-publish
 
 OpenClaw 的小红书自动发布技能，支持飞书指令监听和自动风格转换。
 

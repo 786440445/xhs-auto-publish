@@ -1,5 +1,5 @@
 ---
-name: xiaohongshu-publisher
+name: xhs-auto-publish
 description: 自动发布内容到小红书，支持飞书指令监听和自动风格转换
 metadata:
   version: 1.0.0
